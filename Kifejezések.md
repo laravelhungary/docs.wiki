@@ -1,3 +1,7 @@
+## Alapelvek
+
+A cél az, hogy a magyar dokumentációt olvasó fejlesztőknek ne okozzon gondot később egy angol doksi / leírás, ezért a szakkifejezéseket nem fordítjuk magyarra.
+
 ## Nem fordított kifejezések
 
 ### Általános kifejezések
