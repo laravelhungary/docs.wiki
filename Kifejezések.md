@@ -70,3 +70,7 @@ Az alábbiak a Laravel ökoszisztéma saját tulajdonnevei, ezért nem fordítju
 * Socialite
 * Spark
 * Valet
+
+## Fordított kifejezések
+
+* named route = nevesített útvonal
