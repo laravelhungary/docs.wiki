@@ -73,4 +73,4 @@ Az alábbiak a Laravel ökoszisztéma saját tulajdonnevei, ezért nem fordítju
 
 ## Fordított kifejezések
 
-* named route = nevesített útvonal
+* named route = nevesített útvonal (javaslat #19)
